@@ -1,6 +1,6 @@
 Servus, Moin Moin!
 
-Ein Java Tutorial für Menschen, die gerne Java lerne möchten.
+Ein Java Tutorial für Menschen, die gerne Java lernen möchten.
 
 Happy Hacking
 
