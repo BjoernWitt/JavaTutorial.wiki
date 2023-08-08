@@ -4,7 +4,7 @@
 Der Kommandozeilenbefehl von Maven heißt `mvn`. Maven basiert auf zwei wesentlichen Konzepten: **Don't repeat yourself** und **Konventions over Konfigutation**. Mavenprojekte (die häufig Javaprojekte sind) werden in einer vorgegebenen Projektstruktur erstellt. 
 
 ### Installation Schritt für Schritt
-1. Herunterladen der Installationsdatei aus dem Internet: [Download maven](https://maven.apache.org/download.cgi), Siehe: `Files` -> `Binary zip archive` -> `apache-maven-3.9.4-bin.zip` klicken
+1. Herunterladen der Installationsdatei aus dem Internet: [Download Maven](https://maven.apache.org/download.cgi), Siehe: `Files` -> `Binary zip archive` -> `apache-maven-3.9.4-bin.zip` klicken
 2. Nach dem Herunterladen sollte im Download-Ordner (`C:\Users\<Anwender>\Downloads`) die nachfolgend genannte Datei liegen: `apache-maven-3.9.4-bin.zip`
 3. Das Zip-File kann dann an eine beliebige Stelle auf der Festplatte ausgepackt werden. Man muss sich aber den Speicherort merken. Mein Vorschlag ist den nachfolgenden Speicherort zu nutzen: `C:\Tools\runtime\java\maven`. 
 4. Also Auspacken des Zip geht mit Mouseover über der Zip-Datei -> rechte Maustaste Kontext Menü -> Auswahl: `Alle Extrahieren...` -> Eingabe Ziel-Ordner: `C:\Tools\runtime\maven` -> Abschließend den Ordner `apache-maven-3.9.4` umbenennen in `3.9.4`.
