@@ -1,0 +1,2 @@
+Apache Maven (kurz Maven) ist ein Build-Werkzeug, dass über die Kommandozeile gesteuert wird. Maven kann Programmiertexte, die man schreibt, in ausführbare Programme wandeln, indem es den Compiler anwendet. Es erzeugt aus Textdateien Binärdateien, die der Computer ausführen kann. Darüber hinaus besitzt Maven beispielsweise noch weitere sehr nützliche Funktionen zu einheitlichen Verwaltung von Projekten und Binärdateien, sowie die Versionisierung von Bibliotheken.
+
