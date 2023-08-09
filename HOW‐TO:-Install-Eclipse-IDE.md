@@ -1,4 +1,4 @@
-Eclipse ist eine integrierte Entwicklungsumgebung. Eclipse erlaubt es dem Entwickler, die Komplexität eines Projektes einfach und übersichtlich einzusehen und zu verwalten. Es bietet Vorteile, indem es einen Projekt Explorer zu einfachen Übersicht und Navigation anbietet und es die Quelltexte miteinander verknüpfte und nach Syntax "ge-highlight-et" anzeigt.
+Eclipse ist eine integrierte Entwicklungsumgebung. Eclipse erlaubt es dem Entwickler, die Komplexität eines Projektes einfach und übersichtlich einzusehen und zu verwalten. Es bietet Vorteile, indem es einen Projekt Explorer zu einfachen Übersicht und Navigation anbietet und es die Quelltexte miteinander verknüpft und nach Syntax "ge-highlight-et" anzeigt.
 
 ### Allgemeine Hinweise und Tips
 Eclipse bringt eine eigene Laufzeitumgebung und einen eigenen Compiler mit. Theoretisch kann man bei Eclipse ohne separate Installation von Java und Maven starten. Zum besseren Verständnis der Technologie, hat es sich jedoch bewährt, diese ebenfalls zur Hand zu haben.
