@@ -11,17 +11,17 @@ Der Kommandozeilenbefehl von Maven heißt `mvn`. Maven basiert auf zwei wesentli
 3. Das Zip-File kann dann an eine beliebige Stelle auf der Festplatte ausgepackt werden. Man muss sich aber den Speicherort merken. Mein Vorschlag ist den nachfolgenden Speicherort zu nutzen: `C:\Tools\runtime\maven`. 
 4. Also Auspacken des Zip geht mit Mouseover über der Zip-Datei -> rechte Maustaste Kontext Menü -> Auswahl: `Alle Extrahieren...` -> Eingabe Ziel-Ordner: `C:\Tools\runtime\maven` -> Abschließend den Ordner `apache-maven-3.9.4` umbenennen in `3.9.4`.
 5. Jetzt muss die Datei `mvn.exe` noch in die Pfadvariable des Betriebssystems hinterlegt werden, damit das System das Programm jederzeit finden kann.  Hierzu könnt müsst ihr in die `System -> Info` navigieren. Dort kommt ihr hin, indem ihr die Tastenkombination `Windows Taste + i Taste` drückt. Falls `Info` dort nicht ausgewählt ist, müsst ihr es auswählen (ganz unten). In der Info-Übersicht auf `Erweiterte Systemeinstellungen` klicken. Dann klickt ihr (falls nicht schon ausgewählt) auf den Tab `Erweitert` und klickt den Button `Umgebungsvariablen`.
-6. Im unteren Abschnitt klickt Ihr auf `Neu...` und vergebt den Namen `MAVEN_HOME` als Variablennamen und als Wert der Variablen gebt ihr den Pfad eurer Java-Installation ein. Wenn Ihr die Empfehlung von oben übernommen habt ist dies: `C:\Tools\runtime\maven\3.9.4`. Dann `OK` klicken. 
+6. Im unteren Abschnitt klickt Ihr auf `Neu...` und vergebt den Namen `M2_HOME` als Variablennamen und als Wert der Variablen gebt ihr den Pfad eurer Java-Installation ein. Wenn Ihr die Empfehlung von oben übernommen habt ist dies: `C:\Tools\runtime\maven\3.9.4`. Dann `OK` klicken. 
 
-![maven1](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/f46546e8-a5fc-4f15-9041-2dca48dc7180)
+![maven1](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/4ead6879-1de4-4793-810a-d0ed3bb2afa3)
 
 7. Im unteren Abschnitt muss dann der Eintrag MAVEN_HOME erscheinen. Anschließend wählt Ihr dann die Zeile `Path` aus und klickt den auf `Bearbeiten...`
  
-![maven2](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/0c77e476-c13f-4c1e-b1e8-68910728282b)
+![maven2](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/fa81e645-4097-4f0b-8832-ade3bd6fc605)
 
 8. In dem erscheinendem Fenster drückt Ihr `Neu...` und gebt in der darauf hin aktiven Zeile in der Tabelle den Wert `%MAVEN_HOME%\bin` ein. Dann klickt ihr auf `OK`. Und schließt alle weiteren zuvor geöffneten Fenster (`Umgebungsvariablen` + `Systemeigenschaften`) ebenfalls mit `OK`.
 
-![maven3](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/770c468f-ea1c-4009-9393-d40ed8504ba9)
+![maven3](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/12feafdd-72ef-420a-8d29-56be5e994514)
 
 9. Jetzt müssen wir noch testen, ob alles funktioniert hat. Dazu klicken wir `Window Taste + R Taste` und geben anschließend `cmd + ENTER` ein. Im neuen Fenster testen wir, ob das System die Befehle `mvn -v` über die Path-Variable erfolgreich auflösen kann:
 
