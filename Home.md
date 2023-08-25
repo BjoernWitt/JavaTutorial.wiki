@@ -4,7 +4,7 @@ in diesem Wiki findet Ihr ein Tutorial, dass zum Einstieg in die Welt von Java d
 
 ### Übersicht
 * Installation der Tool zur Java-Entwicklung:
-  * [HOW-TO: Installation von Eclipse (Entwicklungsumgebung)](https://github.com/BjoernWitt/JavaTutorial/wiki/HOW%E2%80%90TO:-Install-Eclipse-IDE)
-  * [HOW-TO: Installation von Java](https://github.com/BjoernWitt/JavaTutorial/wiki/HOW%E2%80%90TO:-Installation-Java-Runtime-Environment-(JRE)-und--das-Java-Development-Kit-(JDK))
-  * [HOW-TO: Installation von Maven](https://github.com/BjoernWitt/JavaTutorial/wiki/HOW%E2%80%90TO:-Installation-Apache-Maven)
+  * [HOW-TO: Installation von Java](https://github.com/BjoernWitt/JavaTutorial/wiki/99_01_HOW%E2%80%90TO:-Installation-Java-Runtime-Environment-(JRE)-und--das-Java-Development-Kit-(JDK))
+  * [HOW-TO: Installation von Eclipse (Entwicklungsumgebung)](https://github.com/BjoernWitt/JavaTutorial/wiki/99_02_HOW%E2%80%90TO:-Install-Eclipse-IDE)
+  * [HOW-TO: Installation von Maven](https://github.com/BjoernWitt/JavaTutorial/wiki/99_03_HOW%E2%80%90TO:-Installation-Apache-Maven)
 
