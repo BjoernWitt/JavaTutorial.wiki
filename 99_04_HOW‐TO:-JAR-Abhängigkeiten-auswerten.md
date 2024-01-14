@@ -12,11 +12,10 @@ Projekte, die mit Maven arbeiten, können dies einfach über maven abbilden. Wen
 > SET libFolder=C:\...\WEB-INF\lib\
 > SET jdeps=C:\...\open_jdk_15_0_2\bin\jdeps.exe
 > SET outDir=deps\
-
- 
-`for /R "%libFolder%" %%f in (*.jar) do (`
-    `%jdeps% --dot-output %outDir%%%~nf --multi-release base --api-only --class-path %libFolder%* -recursive %libFolder%%%~nf.jar`
-`)`
+>  
+> for /R "%libFolder%" %%f in (*.jar) do (
+>    %jdeps% --dot-output %outDir%%%~nf --multi-release base --api-only --class-path %libFolder%* -recursive %libFolder%%%~nf.jar
+> )
 
 
 
