@@ -6,13 +6,9 @@ Projekte, die mit Maven arbeiten, können dies einfach über maven abbilden. Wen
 ### Auswertung der Abhängigkeiten Schritt für Schritt
 1. Erstellung eines batch files, dass die Abhängigkeiten der JARs für uns in Ergebnisdateien zusammenstellt: 
 > @ECHO OFF
-> :------------------------------
-> : Java dependency check
-> :------------------------------
 > SET libFolder=C:\...\WEB-INF\lib\
 > SET jdeps=C:\...\open_jdk_15_0_2\bin\jdeps.exe
 > SET outDir=deps\
->  
 > for /R "%libFolder%" %%f in (*.jar) do (
 >    %jdeps% --dot-output %outDir%%%~nf --multi-release base --api-only --class-path %libFolder%* -recursive %libFolder%%%~nf.jar
 > )
