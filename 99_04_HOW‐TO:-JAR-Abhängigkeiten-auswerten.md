@@ -11,7 +11,7 @@ Projekte, die mit Maven arbeiten, können dies einfach über maven abbilden. Wen
 
 `SET libFolder=C:\...\WEB-INF\lib\`
 
-`SET jdeps=C:\...\open_jdk_15_0_2\bin\jdeps.exe`
+`SET jdeps=C:\Tools\runtime\java\openjdk\20.0.2\bin\jdeps.exe`
 
 `SET outDir=deps\`
 
