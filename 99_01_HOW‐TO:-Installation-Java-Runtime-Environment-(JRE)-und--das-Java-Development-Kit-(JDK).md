@@ -6,7 +6,7 @@ Da wir auf Softwareentwicklung aus sind und die Laufzeitumgebung von Java (JRE) 
 
 ### Installation Schritt für Schritt ###
 
-1. Herunterladen der Installationsdatei aus dem Internet: [OpenJDK 20](https://jdk.java.net/23/), Siehe: `Builds` -> `Windows/x64` -> `zip` klicken
+1. Herunterladen der Installationsdatei aus dem Internet: [OpenJDK 23](https://jdk.java.net/23/), Siehe: `Builds` -> `Windows/x64` -> `zip` klicken
 2. Nach dem Herunterladen sollte im Download-Ordner (`C:\Users\<Anwender>\Downloads`) die nachfolgend genannte Datei liegen: `openjdk-23_windows-x64_bin.zip`
 3. Das Zip-File kann dann an eine beliebige Stelle auf der Festplatte ausgepackt werden. Man muss sich aber den Speicherort merken. Mein Vorschlag ist den nachfolgenden Speicherort zu nutzen: `C:\Tools\runtime\java\openjdk`. 
 4. Also Auspacken des Zip geht mit Mouseover über der Zip-Datei -> rechte Maustaste Kontext Menü -> Auswahl: `Alle Extrahieren...` -> Eingabe Ziel-Ordner: `C:\Tools\runtime\java\openjdk` -> Abschließend den Ordner `jdk-23.0.0` umbenennen in `23.0.0`.
