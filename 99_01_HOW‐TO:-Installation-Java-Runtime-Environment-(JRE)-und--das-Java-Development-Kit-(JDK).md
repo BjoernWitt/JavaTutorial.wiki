@@ -13,7 +13,7 @@ Da wir auf Softwareentwicklung aus sind und die Laufzeitumgebung von Java (JRE) 
 5. Jetzt müssen die Dateien: `java.exe` und `javac.exe` noch in die Pfadvariable des Betriebssystems hinterlegt werden, damit das System diese Programme jederzeit finden kann. Hierzu könnt müsst ihr in die `System -> Info` navigieren. Dort kommt ihr hin, indem ihr die Tastenkombination `Windows Taste + i Taste` drückt. Falls Info dort nicht ausgewählt ist, müsst ihr es auswählen (ganz unten). In der Info-Übersicht auf `Erweiterte Systemeinstellungen` klicken. Dann klickt ihr (falls nicht schon ausgewählt) auf den Tab `Erweitert` und klickt den Button `Umgebungsvariablen`.
 6. Im unteren Abschnitt klickt Ihr auf `Neu...` und vergebt den Namen `JAVA_HOME` als Variablennamen und als Wert der Variablen gebt ihr den Pfad eurer Java-Installation ein. Wenn Ihr die Empfehlung von oben übernommen habt ist dies: `C:\Tools\runtime\java\openjdk\23.0.0`. Dann `OK` klicken. 
 
-![Systemvariablen1](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/b90b9fda-e4ea-4138-8627-2e544210984d)
+![JavaHome](https://github.com/user-attachments/assets/89025132-4913-45c6-a4f7-4425b153a2e9)
 
 7. Im unteren Abschnitt muss dann der Eintrag JAVA_HOME erscheinen. Anschließend wählt Ihr dann die Zeile `Path` aus und klickt den auf `Bearbeiten...`
  
@@ -25,7 +25,7 @@ Da wir auf Softwareentwicklung aus sind und die Laufzeitumgebung von Java (JRE) 
 
 9. Jetzt müssen wir noch testen, ob alles funktioniert hat. Dazu klicken wir `Window Taste + R Taste` und geben anschließend `cmd + ENTER` ein. Im neuen Fenster testen wir, ob das System die Befehle `javac -version` und `java -version` über die Path-Variable erfolgreich auflösen kann:
 
-![Systemvariablen4](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/a8476350-8f4b-4733-ab7a-3e9752b0d1ab)
+![JavaVersion](https://github.com/user-attachments/assets/c747448c-0575-49f9-a58d-bf8f5df50e8a)
 
 10. Fertig, das JDK ist jetzt erfolgreich installiert! :-)
 
