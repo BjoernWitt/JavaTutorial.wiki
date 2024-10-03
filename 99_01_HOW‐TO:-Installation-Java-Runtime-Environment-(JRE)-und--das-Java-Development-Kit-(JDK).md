@@ -6,12 +6,12 @@ Da wir auf Softwareentwicklung aus sind und die Laufzeitumgebung von Java (JRE) 
 
 ### Installation Schritt für Schritt ###
 
-1. Herunterladen der Installationsdatei aus dem Internet: [OpenJDK 20](https://jdk.java.net/20/), Siehe: `Builds` -> `Windows/x64` -> `zip` klicken
-2. Nach dem Herunterladen sollte im Download-Ordner (`C:\Users\<Anwender>\Downloads`) die nachfolgend genannte Datei liegen: `openjdk-20.0.2_windows-x64_bin.zip`
+1. Herunterladen der Installationsdatei aus dem Internet: [OpenJDK 20](https://jdk.java.net/23/), Siehe: `Builds` -> `Windows/x64` -> `zip` klicken
+2. Nach dem Herunterladen sollte im Download-Ordner (`C:\Users\<Anwender>\Downloads`) die nachfolgend genannte Datei liegen: `openjdk-23_windows-x64_bin.zip`
 3. Das Zip-File kann dann an eine beliebige Stelle auf der Festplatte ausgepackt werden. Man muss sich aber den Speicherort merken. Mein Vorschlag ist den nachfolgenden Speicherort zu nutzen: `C:\Tools\runtime\java\openjdk`. 
-4. Also Auspacken des Zip geht mit Mouseover über der Zip-Datei -> rechte Maustaste Kontext Menü -> Auswahl: `Alle Extrahieren...` -> Eingabe Ziel-Ordner: `C:\Tools\runtime\java\openjdk` -> Abschließend den Ordner `jdk-20.0.2` umbenennen in `20.0.2`.
+4. Also Auspacken des Zip geht mit Mouseover über der Zip-Datei -> rechte Maustaste Kontext Menü -> Auswahl: `Alle Extrahieren...` -> Eingabe Ziel-Ordner: `C:\Tools\runtime\java\openjdk` -> Abschließend den Ordner `jdk-23.0.0` umbenennen in `23.0.0`.
 5. Jetzt müssen die Dateien: `java.exe` und `javac.exe` noch in die Pfadvariable des Betriebssystems hinterlegt werden, damit das System diese Programme jederzeit finden kann. Hierzu könnt müsst ihr in die `System -> Info` navigieren. Dort kommt ihr hin, indem ihr die Tastenkombination `Windows Taste + i Taste` drückt. Falls Info dort nicht ausgewählt ist, müsst ihr es auswählen (ganz unten). In der Info-Übersicht auf `Erweiterte Systemeinstellungen` klicken. Dann klickt ihr (falls nicht schon ausgewählt) auf den Tab `Erweitert` und klickt den Button `Umgebungsvariablen`.
-6. Im unteren Abschnitt klickt Ihr auf `Neu...` und vergebt den Namen `JAVA_HOME` als Variablennamen und als Wert der Variablen gebt ihr den Pfad eurer Java-Installation ein. Wenn Ihr die Empfehlung von oben übernommen habt ist dies: `C:\Tools\runtime\java\openjdk\20.0.2`. Dann `OK` klicken. 
+6. Im unteren Abschnitt klickt Ihr auf `Neu...` und vergebt den Namen `JAVA_HOME` als Variablennamen und als Wert der Variablen gebt ihr den Pfad eurer Java-Installation ein. Wenn Ihr die Empfehlung von oben übernommen habt ist dies: `C:\Tools\runtime\java\openjdk\23.0.0`. Dann `OK` klicken. 
 
 ![Systemvariablen1](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/b90b9fda-e4ea-4138-8627-2e544210984d)
 
