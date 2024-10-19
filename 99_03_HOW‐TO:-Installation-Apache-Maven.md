@@ -13,7 +13,7 @@ Der Kommandozeilenbefehl von Maven heißt `mvn`. Maven basiert auf zwei wesentli
 5. Jetzt muss die Datei `mvn.exe` noch in die Pfadvariable des Betriebssystems hinterlegt werden, damit das System das Programm jederzeit finden kann.  Hierzu könnt müsst ihr in die `System -> Info` navigieren. Dort kommt ihr hin, indem ihr die Tastenkombination `Windows Taste + i Taste` drückt. Falls `Info` dort nicht ausgewählt ist, müsst ihr es auswählen (ganz unten). In der Info-Übersicht auf `Erweiterte Systemeinstellungen` klicken. Dann klickt ihr (falls nicht schon ausgewählt) auf den Tab `Erweitert` und klickt den Button `Umgebungsvariablen`.
 6. Im unteren Abschnitt klickt Ihr auf `Neu...` und vergebt den Namen `M2_HOME` als Variablennamen und als Wert der Variablen gebt ihr den Pfad eurer Java-Installation ein. Wenn Ihr die Empfehlung von oben übernommen habt ist dies: `C:\Tools\runtime\maven\3.9.9`. Dann `OK` klicken. 
 
-![maven1](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/4ead6879-1de4-4793-810a-d0ed3bb2afa3)
+![Maven1](https://github.com/user-attachments/assets/1f63fa50-9325-41f7-9054-cfb58f508d2f)
 
 7. Im unteren Abschnitt muss dann der Eintrag MAVEN_HOME erscheinen. Anschließend wählt Ihr dann die Zeile `Path` aus und klickt den auf `Bearbeiten...`
  
@@ -23,9 +23,10 @@ Der Kommandozeilenbefehl von Maven heißt `mvn`. Maven basiert auf zwei wesentli
 
 ![maven3](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/12feafdd-72ef-420a-8d29-56be5e994514)
 
+
 9. Jetzt müssen wir noch testen, ob alles funktioniert hat. Dazu klicken wir `Window Taste + R Taste` und geben anschließend `cmd + ENTER` ein. Im neuen Fenster testen wir, ob das System die Befehle `mvn -v` über die Path-Variable erfolgreich auflösen kann:
 
-![maven4](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/259ece17-d447-40be-9eee-c8564db68619)
+![Maven4](https://github.com/user-attachments/assets/05bf7166-a12c-4728-adba-6229d736d44e)
 
 10. Fertig, Maven ist jetzt erfolgreich installiert! :-)
 
