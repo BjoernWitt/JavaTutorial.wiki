@@ -6,12 +6,12 @@ Der Kommandozeilenbefehl von Maven heißt `mvn`. Maven basiert auf zwei wesentli
 **Achtung:** Maven benötigt die [Installation eines Java Development Kit ](https://github.com/BjoernWitt/JavaTutorial/wiki/HOW%E2%80%90TO:-Installation-Java-Runtime-Environment-(JRE)-und--das-Java-Development-Kit-(JDK)).
 
 ### Installation Schritt für Schritt
-1. Herunterladen der Installationsdatei aus dem Internet: [Download Maven](https://maven.apache.org/download.cgi), Siehe: `Files` -> `Binary zip archive` -> `apache-maven-3.9.4-bin.zip` klicken
-2. Nach dem Herunterladen sollte im Download-Ordner (`C:\Users\<Anwender>\Downloads`) die nachfolgend genannte Datei liegen: `apache-maven-3.9.4-bin.zip`
+1. Herunterladen der Installationsdatei aus dem Internet: [Download Maven](https://maven.apache.org/download.cgi), Siehe: `Files` -> `Binary zip archive` -> `apache-maven-3.9.9-bin.zip` klicken
+2. Nach dem Herunterladen sollte im Download-Ordner (`C:\Users\<Anwender>\Downloads`) die nachfolgend genannte Datei liegen: `apache-maven-3.9.9-bin.zip`
 3. Das Zip-File kann dann an eine beliebige Stelle auf der Festplatte ausgepackt werden. Man muss sich aber den Speicherort merken. Mein Vorschlag ist den nachfolgenden Speicherort zu nutzen: `C:\Tools\runtime\maven`. 
-4. Also Auspacken des Zip geht mit Mouseover über der Zip-Datei -> rechte Maustaste Kontext Menü -> Auswahl: `Alle Extrahieren...` -> Eingabe Ziel-Ordner: `C:\Tools\runtime\maven` -> Abschließend den Ordner `apache-maven-3.9.4` umbenennen in `3.9.4`.
+4. Also Auspacken des Zip geht mit Mouseover über der Zip-Datei -> rechte Maustaste Kontext Menü -> Auswahl: `Alle Extrahieren...` -> Eingabe Ziel-Ordner: `C:\Tools\runtime\maven` -> Abschließend den Ordner `apache-maven-3.9.9` umbenennen in `3.9.9`.
 5. Jetzt muss die Datei `mvn.exe` noch in die Pfadvariable des Betriebssystems hinterlegt werden, damit das System das Programm jederzeit finden kann.  Hierzu könnt müsst ihr in die `System -> Info` navigieren. Dort kommt ihr hin, indem ihr die Tastenkombination `Windows Taste + i Taste` drückt. Falls `Info` dort nicht ausgewählt ist, müsst ihr es auswählen (ganz unten). In der Info-Übersicht auf `Erweiterte Systemeinstellungen` klicken. Dann klickt ihr (falls nicht schon ausgewählt) auf den Tab `Erweitert` und klickt den Button `Umgebungsvariablen`.
-6. Im unteren Abschnitt klickt Ihr auf `Neu...` und vergebt den Namen `M2_HOME` als Variablennamen und als Wert der Variablen gebt ihr den Pfad eurer Java-Installation ein. Wenn Ihr die Empfehlung von oben übernommen habt ist dies: `C:\Tools\runtime\maven\3.9.4`. Dann `OK` klicken. 
+6. Im unteren Abschnitt klickt Ihr auf `Neu...` und vergebt den Namen `M2_HOME` als Variablennamen und als Wert der Variablen gebt ihr den Pfad eurer Java-Installation ein. Wenn Ihr die Empfehlung von oben übernommen habt ist dies: `C:\Tools\runtime\maven\3.9.9`. Dann `OK` klicken. 
 
 ![maven1](https://github.com/BjoernWitt/JavaTutorial/assets/141564453/4ead6879-1de4-4793-810a-d0ed3bb2afa3)
 
