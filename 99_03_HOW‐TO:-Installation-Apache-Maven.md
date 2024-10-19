@@ -1,9 +1,9 @@
 [Apache Maven](https://de.wikipedia.org/wiki/Apache_Maven) (kurz Maven) ist ein Build-Werkzeug, dass über die Kommandozeile gesteuert wird. Maven kann Programmiertexte, die man schreibt, in ausführbare Programme wandeln, indem Maven den Compiler anwendet. Maven erzeugt so aus Textdateien Binärdateien (oder Bibliotheken), die der Computer ausführen kann. Darüber hinaus besitzt Maven beispielsweise noch weitere sehr nützliche Funktionen zu einheitlichen Verwaltung von Projekten und Bibliotheken durch die Organisation der Zusammenstellung und Versionisierung von dieser Binärdateien.
 
 ### Allgemeine Hinweise und Tips
-Der Kommandozeilenbefehl von Maven heißt `mvn`. Maven basiert auf zwei wesentlichen Konzepten: **Don't repeat yourself** und **Konventions over Konfigutation**. Mavenprojekte (die häufig Javaprojekte sind) werden in einer vorgegebenen Projektstruktur erstellt. 
+Der Kommandozeilenbefehl von Maven heißt `mvn`. Maven basiert auf zwei wesentlichen Konzepten: **Don't repeat yourself** und **Conventions over Configutation**. Mavenprojekte (,die häufig Javaprojekte sind,) werden in einer vorgegebenen Projektstruktur erstellt. 
 
-**Achtung:** Maven benötigt die [Installation eines Java Development Kit ](https://github.com/BjoernWitt/JavaTutorial/wiki/HOW%E2%80%90TO:-Installation-Java-Runtime-Environment-(JRE)-und--das-Java-Development-Kit-(JDK)).
+**Achtung:** Maven benötigt die [Installation eines Java Development Kit ](https://github.com/BjoernWitt/JavaTutorial/wiki/99_01_HOW%E2%80%90TO:-Installation-Java-Runtime-Environment-(JRE)-und--das-Java-Development-Kit-(JDK)).
 
 ### Installation Schritt für Schritt
 1. Herunterladen der Installationsdatei aus dem Internet: [Download Maven](https://maven.apache.org/download.cgi), Siehe: `Files` -> `Binary zip archive` -> `apache-maven-3.9.9-bin.zip` klicken
