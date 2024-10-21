@@ -4,7 +4,7 @@ Security ist heutzutage ein essenzielles Thema in der Anwendungsentwicklung. Die
 
 ## Prinzip: Deklarative und Programmatische Lösungen
 
-Die wesentlichsten schützenswerten Asset im Jakarta EE System sind Container. Darüber hinaus gehört auch die Anbindung peripherer Systeme (Datenbanken, etc.) mit zu diesen Assets. 
+Die wesentlichen schützenswerten Asset im Jakarta EE System sind Container. Darüber hinaus gehört auch die Anbindung peripherer Systeme (Datenbanken, etc.) mit zu diesen Assets, wenn vom System Zugriff auf diese erfolgt. 
  * Web/Servlet Container
  * EJB Container
  * Application Client Container
