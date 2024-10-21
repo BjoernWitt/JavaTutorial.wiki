@@ -14,6 +14,8 @@ Um diese Assets einer Anwendung zu schützen, lassen sich die Vorgehensweisen pr
 
 ![DeclVsProg](https://github.com/user-attachments/assets/ab59d3d5-e34b-4f56-899b-332c23eb5e23)
 
+Deklarative Lösungen sind zunächst empfohlen, da sie technisch ausgereift sind und schnellen Entwicklungsfortschritt ermöglichen. Da deklarative Lösungen allerdings funktional eingeschränkt sein können, ist es zuweilen erforderlich programmatische Lösungsansätze zu verfolgen. Dies passiert, wenn deklarative Lösungen nicht ausreichend sind und die fachlichen oder technischen Vorgaben umzusetzen. 
+
 ## Java Authentication and Authorization Service (JAAS)
 
 Einen Grundstein für die frühe Idee von Java Security legte die Programmierschnittstelle [PAM](https://de.wikipedia.org/wiki/Pluggable_Authentication_Modules) (Pluggable Authentication Modules). In PAM werden die Authentisierungsmodule konfiguriert ohne, dass Softwareteile neu kompiliert werden müssen. Nachdem es in dem ersten Release der Servlet API in 1998 weder wesentliche Security (außer: `HttpServletRequest.getRemoteUser()`) gab, wurde [JAAS](https://de.wikipedia.org/wiki/Java_Authentication_and_Authorization_Service) mit der Java SE (Standard Edition) 1.3.1 als Erweiterung und in Java 1.4 (Feb. 2002) als Teil der Java Platform integriert. Prinzipiell ist JAAS eine Java Implentierung von PAM. 
