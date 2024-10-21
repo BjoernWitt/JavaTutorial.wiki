@@ -18,7 +18,7 @@ Deklarative Lösungen sind zunächst empfohlen, da sie technisch ausgereift sind
 
 ## Java Authentication and Authorization Service (JAAS)
 
-Einen Grundstein für die frühe Idee von Java Security legte die Programmierschnittstelle [PAM](https://de.wikipedia.org/wiki/Pluggable_Authentication_Modules) (Pluggable Authentication Modules). In PAM werden Authentisierungsmodule konfiguriert ohne, dass Softwareteile neu kompiliert werden müssen. Nachdem es in dem ersten Release der Servlet API in 1998 weder wesentliche Security (außer: `HttpServletRequest.getRemoteUser()`) gab, wurde [JAAS](https://de.wikipedia.org/wiki/Java_Authentication_and_Authorization_Service) mit der Java SE (Standard Edition) 1.3.1 als Erweiterung und in Java 1.4 (Feb. 2002) als Teil der Java Platform integriert. Prinzipiell ist JAAS eine Java Implentierung von PAM. 
+Einen Grundstein für die frühe Idee von Java Security legte die Programmierschnittstelle [PAM](https://de.wikipedia.org/wiki/Pluggable_Authentication_Modules) (Pluggable Authentication Modules). In PAM werden Authentisierungsmodule konfiguriert, ohne dass Softwareteile neu kompiliert werden müssen. Nachdem es in dem ersten Release der Servlet API in 1998 weder wesentliche Security (außer: `HttpServletRequest.getRemoteUser()`) gab, wurde [JAAS](https://de.wikipedia.org/wiki/Java_Authentication_and_Authorization_Service) mit der Java SE (Standard Edition) 1.3.1 als Erweiterung und in Java 1.4 (Feb. 2002) als integrierter Teil der Java Platform veröffentlicht. Prinzipiell ist JAAS von der Idee her, eine Java Implementierung von PAM. 
 
 ![JAAS1](https://github.com/user-attachments/assets/69f5a945-3481-4ec1-a024-2e1721671ce9)
 
