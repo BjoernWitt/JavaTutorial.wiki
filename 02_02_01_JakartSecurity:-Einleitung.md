@@ -30,7 +30,7 @@ _Authentication_ bedeutet, dass der Benutzer zweifelsfrei erkannt wird. _Authori
 * Einführung des Typs `Subject` auf Basis des X.509 Public Keys
 * Principal Matching für frühes Rollenkonzept
 
-Dies bedeutet, dass JAAS im Wesentlichen einen deklarativen Ansatz verfolgt. Die Stärken von JAAS zeigen sich in einer Intranet Lösung mit einer 3-Schichten Architektur. In dieser können problemlos die geschützten Konfigurationen, durch Administratoren auf dem Server erfolgen (Deployment Decriptor). Der Einsatz für eine offene Web-Anwendungen, in der sich beliebige Benutzer anmelden können und für die das Rechtesystem komplett von der Anwendung verwaltet werden sollte, passte zu dem bisherigen Standard kaum.
+Dies bedeutet, dass JAAS, obwohl es auch programmatische Lösungen ermöglichte, im Wesentlichen aber einen deklarativen Ansatz verfolgt. Die Stärken von JAAS zeigen sich in einer Intranet Lösung mit einer 3-Schichten Architektur. In dieser können problemlos die geschützten Konfigurationen, durch Administratoren auf dem Server erfolgen (Deployment Descriptor). Der Einsatz für eine offene Web-Anwendungen, in der sich beliebige Benutzer anmelden können und für die das Rechtesystem komplett von der Anwendung verwaltet werden sollte, passte zu dem bisherigen Standard kaum.
 
 ## Quellen
 
