@@ -14,7 +14,7 @@ Um diese Assets einer Anwendung zu schützen, lassen sich die Vorgehensweisen pr
 
 ![DeclVsProg](https://github.com/user-attachments/assets/ab59d3d5-e34b-4f56-899b-332c23eb5e23)
 
-Deklarative Lösungen sind zunächst empfohlen, da sie technisch ausgereift sind und schnellen Entwicklungsfortschritt ermöglichen. Da deklarative Lösungen allerdings funktional eingeschränkt sein können, ist es zuweilen erforderlich programmatische Lösungsansätze zu verfolgen. Dies passiert, wenn deklarative Lösungen nicht ausreichend sind und die fachlichen oder technischen Vorgaben umzusetzen. 
+Deklarative Lösungen sind zunächst empfohlen, da sie technisch ausgereift sind und schnellen Entwicklungsfortschritt ermöglichen. Da deklarative Lösungen allerdings funktional eingeschränkt sein können, ist es zuweilen erforderlich programmatische Lösungsansätze zu verfolgen. 
 
 ## Java Authentication and Authorization Service (JAAS)
 
