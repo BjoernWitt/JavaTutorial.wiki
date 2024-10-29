@@ -4,7 +4,7 @@ Security ist heutzutage ein essenzielles Thema in der Anwendungsentwicklung. Die
 
 ## Prinzip: Multiple Sicherheitsebenen
 
-Ein System kann gegen Angriffe kann auf 3 wesentlich verschiedenen Ebenen gehärtet werden. Diese sind:
+Im wesentlichen kann ein System gegen Angriffe auf 3 Ebenen gehärtet werden:
  * **Physikalische Sicherheit** - Schutz von Eigentum und Leute:
     * Menschliche Angriffe: Raub, Vandalismus, etc.
     * Naturkatastrophen: Feuer, Wasser, Sturm, Erdbeben, etc.
@@ -12,7 +12,7 @@ Ein System kann gegen Angriffe kann auf 3 wesentlich verschiedenen Ebenen gehär
     * Menschliche Katastrophen: Kriege, Terroranschläge, etc.
   * **Technologische Sicherheit** - Schutz durch technische Einschränkungen:
     * Anwendung: Erfolgt durch selbstgeschriebenen Code und die Fremdnutzung von Komponenten
-    * Betriebssystem: Bietet verschiedene Techniken und Methoden zum Schutz vor Gefahren und Angriffen an.
+    * Betriebssystem: Bietet bestehende Techniken und Methoden zum Schutz vor Gefahren und Angriffen an.
     * Netzwerk: Alle Aktionen was die Vertraulichkeit, Integrität und Zugriffe auf Computernetzwerke schützt.
   * **Regeln und Prozeduren** - Schutz der Menschen vor ungewolltes Verschulden oder wenn technisch/physikalisch keine Lösung realisierbar ist.
 
@@ -26,20 +26,20 @@ Unter Informationssicherheit versteht man grundsätzlich die **Vertraulichkeit**
   * **Nonrepudiation** - Ausgeführte Aktionen können zweifelsfrei Benutzern zugewiesen werden. 
   * **Auditing** - Manipulationssichere Verfolgung von sicherheitsrelevanten Ereignissen im System (Logging)
 
-## Prinzip: Deklarative und Programmatische Lösungen
+## Prinzip: Verantwortungsraum in Jakarta EE
 
-Wie zuvor erwähnt, liegt der Schwerpunkt dieses Tutorials auf der Ebene der Technologische Sicherheit. Da im Jakarta EE System die schützenswerten Assets durch Container verwaltet sind, tragen diese auch die Verantwortung hierfür.
+Wie zuvor erwähnt, liegt der Schwerpunkt dieses Tutorials auf der Ebene der technologischen Sicherheit. Da im Jakarta EE System die schützenswerten Assets durch Container verwaltet werden, tragen diese auch die Verantwortung hierfür. Die bekannten EE Container sind:
  * Web/Servlet Container
  * EJB Container
- * Application Client Container
+ * Application Client Container (oder Client im Allgemeinen)
 
-Um die Assets einer Anwendung technisch zu schützen, lassen sich die Vorgehensweisen prinzipiell in zwei Ansätze unterscheiden. Diese sind eine deklarative oder programmatische Lösungen. 
+## Prinzip: Deklarative und Programmatische Lösungen
+
+Um die Assets einer Anwendung in den Containern technisch zu schützen, lassen sich die Vorgehensweisen prinzipiell in zwei Ansätze unterscheiden. Diese sind eine deklarative oder programmatische Lösungen. 
 
 ![DeclVsProg](https://github.com/user-attachments/assets/ab59d3d5-e34b-4f56-899b-332c23eb5e23)
 
 Deklarative Lösungen sind zunächst empfohlen, da sie technisch ausgereift sind und schnellen Entwicklungsfortschritt ermöglichen. Da deklarative Lösungen allerdings funktional eingeschränkt sein können, ist es zuweilen erforderlich programmatische Lösungsansätze zu verfolgen. 
-
-
 
 ## Java Authentication and Authorization Service (JAAS)
 
