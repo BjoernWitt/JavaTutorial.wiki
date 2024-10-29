@@ -2,19 +2,36 @@
 
 Security ist heutzutage ein essenzielles Thema in der Anwendungsentwicklung. Dies ist so, weil insbesondere Web-Anwendungen im offenen Internet zugänglich sind oder Firmen ihre Daten und Zugänge vor schadhaften Fremdzugriffen schützen müssen. Über die Jahre haben sich hierbei Prinzipien und Standards etabliert, die in diesem Tutorial eingangs betrachtet werden, um das ganzheitliche Verständnis zum Thema zu fördern. 
 
+## Prinzip: Multiple Sicherheitsebenen
+
+Ein System kann gegen Angriffe kann auf 3 wesentlich verschiedenen Ebenen gehärtet werden. Diese sind:
+ * **Physikalische Sicherheit** - Schutz von Eigentum und Leute:
+    * Menschliche Angriffe: Raub, Vandalismus, etc.
+    * Naturkatastrophen: Feuer, Wasser, Sturm, Erdbeben, etc.
+    * Unfallverhütung: Stromschläge, allg. Unfälle und Bagatellschäden, wie bspw. Kaffee/Cola in EDV
+    * Menschliche Katastrophen: Kriege, Terroranschläge, etc.
+  * **Technologische Sicherheit** - Schutz durch technische Einschränkungen:
+    * Anwendung: Erfolgt durch selbstgeschriebenen Code und die Fremdnutzung von Komponenten
+    * Betriebssystem: Bietet verschiedene Techniken und Methoden zum Schutz vor Gefahren und Angriffen an.
+    * Netzwerk: Alle Aktionen was die Vertraulichkeit, Integrität und Zugriffe auf Computernetzwerke schützt.
+  * **Regeln und Prozeduren** - Schutz der Menschen vor ungewolltes Verschulden oder wenn technisch/physikalisch keine Lösung realisierbar ist.
+
+Dieses Kapitel befasst sich im wesentlichen mit der Technologische Sicherheit. 
+
 ## Prinzip: Deklarative und Programmatische Lösungen
 
-Die wesentlichen schützenswerten Asset im Jakarta EE System sind Container. Darüber hinaus gehört auch die Anbindung peripherer Systeme (Datenbanken, etc.) mit zu diesen Assets, wenn vom System Zugriff auf diese erfolgt. 
+Die wesentlichen schützenswerten Assets im Jakarta EE System werden durch Container verwaltet.  
  * Web/Servlet Container
  * EJB Container
  * Application Client Container
- * Weitere periphere angebundene Systeme, wie bspw. Datenbank, etc.
 
-Um diese Assets einer Anwendung zu schützen, lassen sich die Vorgehensweisen prinzipiell in zwei Ansätze unterscheiden. Diese sind eine deklarative oder programmatische Lösungen. 
+Um die Assets einer Anwendung zu schützen, lassen sich die Vorgehensweisen prinzipiell in zwei Ansätze unterscheiden. Diese sind eine deklarative oder programmatische Lösungen. 
 
 ![DeclVsProg](https://github.com/user-attachments/assets/ab59d3d5-e34b-4f56-899b-332c23eb5e23)
 
 Deklarative Lösungen sind zunächst empfohlen, da sie technisch ausgereift sind und schnellen Entwicklungsfortschritt ermöglichen. Da deklarative Lösungen allerdings funktional eingeschränkt sein können, ist es zuweilen erforderlich programmatische Lösungsansätze zu verfolgen. 
+
+
 
 ## Java Authentication and Authorization Service (JAAS)
 
