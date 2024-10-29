@@ -16,16 +16,24 @@ Ein System kann gegen Angriffe kann auf 3 wesentlich verschiedenen Ebenen gehär
     * Netzwerk: Alle Aktionen was die Vertraulichkeit, Integrität und Zugriffe auf Computernetzwerke schützt.
   * **Regeln und Prozeduren** - Schutz der Menschen vor ungewolltes Verschulden oder wenn technisch/physikalisch keine Lösung realisierbar ist.
 
-Dieses Kapitel befasst sich im wesentlichen mit der Technologische Sicherheit. 
+Dieses Tutorial befasst sich im wesentlichen mit der technologischen Sicherheit. 
+
+## Prinzip: Informationssicherheit
+
+Unter Informationssicherheit versteht man grundsätzlich die **Vertraulichkeit**, die **Integrität** und **Verfügbarkeit** von Informationen. Weitere Begriffe sind:
+  * **Authentication** - Ein Anwender kann dauerhaft während der Nutzung seine Identität zweifelsfrei nachweisen.
+  * **Authorisation** - Benutzer haben ausreichende Berechtigungen für eingeschränkten Zugriff oder reglementierte Ausführung von Aufgaben.
+  * **Nonrepudiation** - Ausgeführte Aktionen können zweifelsfrei Benutzern zugewiesen werden. 
+  * **Auditing** - Manipulationssichere Verfolgung von sicherheitsrelevanten Ereignissen im System (Logging)
 
 ## Prinzip: Deklarative und Programmatische Lösungen
 
-Die wesentlichen schützenswerten Assets im Jakarta EE System werden durch Container verwaltet.  
+Wie zuvor erwähnt, liegt der Schwerpunkt dieses Tutorials auf der Ebene der Technologische Sicherheit. Da im Jakarta EE System die schützenswerten Assets durch Container verwaltet sind, tragen diese auch die Verantwortung hierfür.
  * Web/Servlet Container
  * EJB Container
  * Application Client Container
 
-Um die Assets einer Anwendung zu schützen, lassen sich die Vorgehensweisen prinzipiell in zwei Ansätze unterscheiden. Diese sind eine deklarative oder programmatische Lösungen. 
+Um die Assets einer Anwendung technisch zu schützen, lassen sich die Vorgehensweisen prinzipiell in zwei Ansätze unterscheiden. Diese sind eine deklarative oder programmatische Lösungen. 
 
 ![DeclVsProg](https://github.com/user-attachments/assets/ab59d3d5-e34b-4f56-899b-332c23eb5e23)
 
