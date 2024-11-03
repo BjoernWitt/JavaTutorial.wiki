@@ -37,7 +37,7 @@ Wie zuvor erwähnt, liegt der Schwerpunkt dieses Tutorials auf der Ebene der tec
 
 Um die Assets einer Anwendung in den Containern technisch zu schützen, lassen sich die Vorgehensweisen prinzipiell in zwei Ansätze unterscheiden. Diese sind eine deklarative oder programmatische Lösungen. 
 
-![DeclVsProg](https://github.com/user-attachments/assets/ab59d3d5-e34b-4f56-899b-332c23eb5e23)
+![JakartaEE1](https://github.com/user-attachments/assets/72ec3f2f-567d-47eb-ab52-8301e730e4ba)
 
 Deklarative Lösungen sind zunächst empfohlen, da sie technisch ausgereift sind und schnellen Entwicklungsfortschritt ermöglichen. Da deklarative Lösungen allerdings funktional eingeschränkt sein können, ist es zuweilen erforderlich programmatische Lösungsansätze zu verfolgen. 
 
