@@ -10,3 +10,5 @@ Eclipse bringt eine eigene Laufzeitumgebung und einen eigenen Compiler mit. Theo
 4. Also Auspacken des Zip geht mit Mouseover über der Zip-Datei -> rechte Maustaste Kontext Menü -> Auswahl: `Alle Extrahieren...` -> Eingabe Ziel-Ordner: `C:\Tools\ide\eclipse` -> Abschließend den ausgepackten Ordner `eclipse` umbenennen in `java_2024_09` oder in `jee_2024_09`, je nachdem, welche Konfiguration ihr herunter geladen habt.
 5. Wer etwas Kompfort haben möchte, kann die Start-Datei `eclipse.exe` noch mit dem Desktop verknüpfen und ggf. an die Taskleiste anheften, damit der Start der IDE einfach und schnell geht. :-)
 6. Start von Eclipse geht über die Datei: `C:\Tools\ide\eclipse\jee_2024_09\eclipse.exe` oder ggf. über die erstellte Verknüpfung auf dem Desktop oder in der Taskleiste.
+7. Abschließend wollen wir der IDE noch etwas mehr Power geben, indem es mehr Arbeitsspeicher nutzen darf, als initial vorgesehen. Hierzu öffnen wir das File: `C:\Tools\ide\eclipse\jee_2024_09\eclipse.ini` und verdoppeln die beiden Werte in: `-Xms512m` und `-Xmx4g`
+![EclipseIniFile](https://github.com/user-attachments/assets/ddbf6b29-de6c-4028-87cb-0614b57e6244)
