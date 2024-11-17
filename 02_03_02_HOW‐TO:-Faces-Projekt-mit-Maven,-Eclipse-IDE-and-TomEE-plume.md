@@ -8,7 +8,7 @@ Es müssen nachfolgende die Komponenten installiert sein, um mit diesem How-To a
 * [Installiere Maven](https://github.com/BjoernWitt/JavaTutorial/wiki/99_03_HOW%E2%80%90TO:-Installation-Apache-Maven)
 * [Installiere Eclipse IDE](https://github.com/BjoernWitt/JavaTutorial/wiki/99_02_HOW%E2%80%90TO:-Install-Eclipse-IDE)
 * [Installiere TomEE](https://github.com/BjoernWitt/JavaTutorial/wiki/99_05_HOW%E2%80%90TO:-Installation-Apache-TomEE-(Plume))
-* [Installiere TomEE in Eclipse IDE]
+* [Installiere TomEE in Eclipse IDE](https://github.com/BjoernWitt/JavaTutorial/wiki/99_07_HOW%E2%80%90TO:-Konfiguriere-TomEE-in-Eclipse-IDE)
 
 TomEE bietet in der Version Plume bereits serverseitig die notwendigen Implementierungen der Faces (und JPA) an. Dies wollen wir in diesem How-To nutzen.
 
