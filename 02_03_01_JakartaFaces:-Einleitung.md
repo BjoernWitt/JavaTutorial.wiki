@@ -1,6 +1,6 @@
 # JakartaFaces: Einleitung
 
-Jakarta Faces ist ein Model-View-Controller Framework. Der Zweck von Jakarta Faces ist, auf einfache Art und Weise, wieder verwertbare Komponenten für Benutzerschnittstellen (User Interfaces) in Webseiten oder Webanwendungen anzuwenden. Zielführend sind hierfür nachfolgende Framework Features:
+Jakarta Faces ist ein Model-View-Controller Framework. Der Zweck von Jakarta Faces ist, auf einfache Art und Weise, wieder verwertbare Komponenten für Benutzerschnittstellen (User Interfaces) in Webseiten oder Webanwendungen bereit zu stellen. Zielführend sind hierfür nachfolgende Framework Features:
 * User Interface Komponenten
 * State Management
 * Event Handling
