@@ -1,6 +1,6 @@
 # JakartaFaces: Einleitung
 
-Jakarta Faces ist ein Model-View-Controller Framework. Der Zweck von Jakarta Faces ist, auf einfache Art und Weise, wieder verwertbare Komponenten für Benutzerschnittstellen (User Interfaces) in Webseiten oder Webanwendungen bereit zu stellen. Zielführend sind hierfür nachfolgende Framework Features:
+Jakarta Faces ist ein Model-View-Controller Framework. Der Zweck von Jakarta Faces ist es, auf einfache Art und Weise, wieder verwertbare Komponenten für Benutzerschnittstellen (User Interfaces) in Webseiten oder Webanwendungen bereit zu stellen. Zielführend sind hierfür nachfolgende Framework Features:
 * User Interface Komponenten
 * State Management
 * Event Handling
@@ -24,7 +24,20 @@ Der Verarbeitungsvorgang eines HTTP-Request an den Server teilt sich für die Ja
 * Invoke Application
 * Render Response 
 
+
+
 ### 1. Phase: Restore View
+
+Nachfolgende Aufgaben erledigt die Phase Restore View:
+* Sicherstellen korrektes Character Encoding 
+* Sicherstellen Spracheinstellung (Request-Locale)
+* Existiert bereits ein Komponentenbaum im Faces Kontext, wird dieser angewendet. Es wird angenommen, dass dieser Komponentenbaum dem aktuellen Stand entspricht.
+* Der Komponentenbaum wird immer neu erstellt, wenn:
+  * Im Falle eines initialen Request, wenn noch kein Komponentenbaum im Faces Kontext existiert.
+  * Im Falle eines Postback-Request, oder 
+  * Wenn innerhalb der View <f:metadata> Information enthalten sind.
+* Existiert am Ende der Phase ein leerer Komponentenbaum, dann werden alle Phasen übersprungen und die Phase 6 wird direkt ausgeführt.
+
 
 
 ### 2. Phase: Apply Request Values
