@@ -42,6 +42,8 @@ Nachfolgende Aufgaben erledigt die Phase Restore View:
 
 ### 2. Phase: Apply Request Values
 
+Der Zweck dieser Phase ist es, jeder Komponente im Komponentenbaum, die Möglichkeit zur Aktualisierung ihres Zustandes, in Bezug auf die Information (parameters, headers, cookies, etc.) aus dem aktuellen Request, zu geben. Wird eine Komponente aktualisiert, so wird dieser neue Zustand "lokaler Wert" genannt. 
+
 Nachfolgende Aufgaben erledigt die Phase Apply Request Values:
 
 
