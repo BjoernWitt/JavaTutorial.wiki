@@ -15,12 +15,13 @@ Die Historie der Jakarta Faces geht bis 2001 zurück. Seit dem wurde es kontinui
 Im Prinzip parst Jakarta Faces die für eine Webanwendung entworfenen User Interface Definitionen und erstellt daraus in Java eine Komponenten basierte Baumstruktur. Üblicherweise werden diese UI-Definitionen durch sogenannte Facelets mit Jakarta Tags in Dateien mit XHTML+XML Notation erstellt. Diese Komponenten Baustruktur kann aber auch direkt durch Java angesprochen (und ggf. erstellt) werden, was aber aus Entwicklersicht schnell unübersichtlich werden kann und deshalb nicht zu empfehlen ist. 
 
 ## Übersicht Model-View-Controller
+Im Faces Framework agieren die Java-Servlets als Controller. Über die komponentenbasierte Baustruktur (Component Tree) kommunizieren die Controller im der View (Faceclet). Backing Beans werden von den Controllern aufgerufen, um die Businesslogik auf die Daten im Model anzuwenden. Darüber hinaus ermöglichen die Backing Beans den Zugriff auf die Daten des Models für die View Komponente.
 
 ![image](https://github.com/user-attachments/assets/733297ca-6819-4c3d-ac07-31770106cb47)
 
 
 
-## Lebenszyklus der Komponenten Baustruktur im Verarbeitungsvorgang auf dem Server
+## Lebenszyklus Komponenten Baumstruktur
 
 Der Verarbeitungsvorgang eines HTTP-Request an den Server teilt sich für die Jakarta Faces in 6 Phasen auf:
 * Restore View
