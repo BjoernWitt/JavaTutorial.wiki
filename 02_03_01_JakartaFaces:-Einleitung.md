@@ -12,7 +12,7 @@ Die Historie der Jakarta Faces geht bis 2001 zurück. Seit dem wurde es kontinui
 
 ## Komponenten basierte Eigenschaft - Komponenten Baumstruktur
 
-Im Prinzip parst Jakarta Faces die für eine Webanwendung entworfenen User Interface Definitionen und erstellt daraus in Java eine Komponenten basierte Baumstruktur. Üblicherweise werden diese UI-Definitionen durch sogenannte Facelets mit Jakarta Tags in Dateien mit XHTML+XML Notation erstellt. Diese Komponenten Baustruktur kann aber auch direkt durch Java angesprochen (und ggf. erstellt) werden, was aber aus Entwicklersicht schnell unübersichtlich und deshalb nicht empfohlen werden kann. 
+Im Prinzip parst Jakarta Faces die für eine Webanwendung entworfenen User Interface Definitionen und erstellt daraus in Java eine Komponenten basierte Baumstruktur. Üblicherweise werden diese UI-Definitionen durch sogenannte Facelets mit Jakarta Tags in Dateien mit XHTML+XML Notation erstellt. Diese Komponenten Baustruktur kann aber auch direkt durch Java angesprochen (und ggf. erstellt) werden, was aber aus Entwicklersicht schnell unübersichtlich werden kann und deshalb nicht zu empfehlen ist. 
 
 ## Lebenszyklus der Komponenten Baustruktur im Verarbeitungsvorgang auf dem Server
 
@@ -31,7 +31,7 @@ Der Verarbeitungsvorgang eines HTTP-Request an den Server teilt sich für die Ja
 Nachfolgende Aufgaben erledigt die Phase Restore View:
 * Sicherstellen korrektes Character Encoding 
 * Sicherstellen Spracheinstellung (Request-Locale)
-* Festlegung (bzw. Herleiten) der ViewId
+* Festlegung (bzw. Herleiten/Validieren) der ViewId
 * Existiert bereits ein Komponentenbaum im Faces Kontext, wird dieser prinzipiell angewendet. Es wird angenommen, dass dieser Komponentenbaum dem aktuellen Status der Anwendung entspricht.
 * Der Komponentenbaum wird jedoch immer (basierend auf den Faclets -> View Definitionen) neu erstellt, wenn:
   * ein initialer Request beim Server eingeht (Es existiert kein Komponentenbaum im Faces Kontext),
@@ -41,6 +41,8 @@ Nachfolgende Aufgaben erledigt die Phase Restore View:
 * Existiert am Ende der Phase ein leerer Komponentenbaum, dann werden alle Phasen übersprungen und die Phase 6 wird direkt ausgeführt.
 
 ### 2. Phase: Apply Request Values
+
+Nachfolgende Aufgaben erledigt die Phase Apply Request Values:
 
 
 ### 3. Phase: Process Validation
