@@ -40,7 +40,7 @@ Nachfolgende Aufgaben erledigt die Phase Restore View:
 * Sicherstellen Spracheinstellung (Request-Locale)
 * Festlegung (bzw. Herleiten/Validieren) der ViewId
 * Existiert bereits ein Komponentenbaum im Faces Kontext, wird dieser prinzipiell angewendet. Es wird angenommen, dass dieser Komponentenbaum dem aktuellen Status der Anwendung entspricht.
-* Der Komponentenbaum wird jedoch immer (basierend auf den Faclets -> View Definitionen) neu erstellt, wenn:
+* Der Komponentenbaum wird jedoch immer (basierend auf den Facelets -> View Definitionen) neu erstellt, wenn:
   * ein initialer Request beim Server eingeht (Es existiert kein Komponentenbaum im Faces Kontext),
   * ein Postback-Request (Ausnahme:  servlet error page) beim Server eingeht, oder 
   * wenn innerhalb einer View <f:metadata> Information enthalten sind.
