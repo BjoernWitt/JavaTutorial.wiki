@@ -31,14 +31,14 @@ Der Verarbeitungsvorgang eines HTTP-Request an den Server teilt sich für die Ja
 Nachfolgende Aufgaben erledigt die Phase Restore View:
 * Sicherstellen korrektes Character Encoding 
 * Sicherstellen Spracheinstellung (Request-Locale)
-* Existiert bereits ein Komponentenbaum im Faces Kontext, wird dieser angewendet. Es wird angenommen, dass dieser Komponentenbaum dem aktuellen Stand entspricht.
-* Der Komponentenbaum wird immer neu erstellt, wenn:
-  * Im Falle eines initialen Request, wenn noch kein Komponentenbaum im Faces Kontext existiert.
-  * Im Falle eines Postback-Request, oder 
-  * Wenn innerhalb der View <f:metadata> Information enthalten sind.
+* Festlegung (bzw. Herleiten) der ViewId
+* Existiert bereits ein Komponentenbaum im Faces Kontext, wird dieser prinzipiell angewendet. Es wird angenommen, dass dieser Komponentenbaum dem aktuellen Status der Anwendung entspricht.
+* Der Komponentenbaum wird jedoch immer (basierend auf den Faclets -> View Definitionen) neu erstellt, wenn:
+  * ein initialer Request beim Server eingeht (Es existiert kein Komponentenbaum im Faces Kontext),
+  * ein Postback-Request (Ausnahme:  servlet error page) beim Server eingeht, oder 
+  * wenn innerhalb einer View <f:metadata> Information enthalten sind.
+* Sicherstellen, dass für jeden Knoten in dem Komponentenbaum die Aktion PostRestoreStateEvent ausgeführt wird.
 * Existiert am Ende der Phase ein leerer Komponentenbaum, dann werden alle Phasen übersprungen und die Phase 6 wird direkt ausgeführt.
-
-
 
 ### 2. Phase: Apply Request Values
 
