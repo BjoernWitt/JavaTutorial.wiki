@@ -38,20 +38,19 @@ Der Verarbeitungsvorgang eines HTTP-Request an den Server teilt sich für die Ja
 Nachfolgende Aufgaben erledigt die Phase Restore View:
 * Sicherstellen korrektes Character Encoding 
 * Sicherstellen Spracheinstellung (Request-Locale)
-* Festlegung (bzw. Herleiten/Validieren) der ViewId
+* Festlegung (bzw. Herleiten/Validieren) der `viewId`
 * Existiert bereits ein Komponentenbaum im Faces Kontext, wird dieser prinzipiell angewendet. Es wird angenommen, dass dieser Komponentenbaum dem aktuellen Status der Anwendung entspricht.
 * Der Komponentenbaum wird jedoch immer (basierend auf den Facelets -> View Definitionen) neu erstellt, wenn:
   * ein initialer Request beim Server eingeht (Es existiert kein Komponentenbaum im Faces Kontext),
   * ein Postback-Request (Ausnahme:  servlet error page) beim Server eingeht, oder 
   * wenn innerhalb einer View <f:metadata> Information enthalten sind.
-* Sicherstellen, dass für jeden Knoten in dem Komponentenbaum die Aktion PostRestoreStateEvent ausgeführt wird.
+* Sicherstellen, dass für jeden Knoten in dem Komponentenbaum die Aktion `PostRestoreStateEvent` ausgeführt wird.
 * Existiert am Ende der Phase ein leerer Komponentenbaum, dann werden alle Phasen übersprungen und die Phase 6 wird direkt ausgeführt.
 
 ### 2. Phase: Apply Request Values
 
 Der Zweck dieser Phase ist es, jeder Komponente im Komponentenbaum, die Möglichkeit zur Aktualisierung ihres Zustandes, in Bezug auf die Information (parameters, headers, cookies, etc.) aus dem aktuellen Request, zu geben. Wird eine Komponente aktualisiert, so wird dieser neue Zustand "lokaler Wert" genannt. 
-
-Nachfolgende Aufgaben erledigt die Phase Apply Request Values:
+Die Methode `UIComponent#processDecodes()` wird im `UIViewRoot` aufgerufen. Diese Methode ruft zuerst für alle child und facet die Methode `processDecode()` auf und anschließend die eigene Methode `UIComponent#decode()`. Abschließend wird die wird die Methode `UIViewRoot#broadcastEvents()` ausgeführt, durch die alle zu dieser Phase vorgesehenen Aktionen in der `FacesEvent` Queue auslöst/getriggert werden.
 
 
 ### 3. Phase: Process Validation
