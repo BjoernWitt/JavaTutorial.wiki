@@ -1,7 +1,7 @@
-Die Eclipse IDE bringt eine eigene Laufzeitumgebung und einen eigenen Compiler mit. Dies bedeutet, dass man mit der IDE nach der Installation sofort loslegen kann, ohne weitere Installationen durchzuführen.
+Die Eclipse IDE bringt eine eigene Laufzeitumgebung und einen eigenen Compiler mit. Dies bedeutet, dass man mit der IDE nach der Installation sofort loslegen kann, ohne weitere Installationen eines Java Compilers durchzuführen.
 
 ## Allgemeine Hinweise und Tips
-Damit die zu erstellende Anwendung auch zentral in einem kontinuierlichen Integrationsprozess erstellt (kompiliert) werden kann, muss sie nach den Vorgaben eines dedizierten Compilers programmiert werden, der auch zentral verfügbar ist. Da Eclipse ohne separate Änderung den internen Compiler und die interne Laufzeitumgebung anwenden und diese zentral nicht verfügbar ist, muss die Verwendung eines gemeinsamen dedizierten Compilers in Eclipse separat konfiguriert werden. Es müssen nachfolgende die Komponenten installiert sein, um mit diesem How-To arbeiten zu können:
+Damit unsere zu erstellenden Anwendung/Programme auch zentral in einem kontinuierlichen Integrationsprozess kompiliert werden können (bsw. durch Maven/Build-Server), müssen sie nach den Vorgaben eines standardisierten Compilers programmiert werden. Da Eclipse ohne geänderte Konfiguration den internen Compiler und die interne Laufzeitumgebung benutzt, muss der dedizierte Compiler in Eclipse separat konfiguriert werden. Hierfür müssen nachfolgende Komponenten installiert sein, um mit diesem How-To arbeiten zu können:
 * [Installiere Java Development Kit (JDK)](https://github.com/BjoernWitt/JavaTutorial/wiki/99_01_HOW%E2%80%90TO:-Installation-Java-Runtime-Environment-(JRE)-und--das-Java-Development-Kit-(JDK)) 
 * [Installiere Eclipse IDE](https://github.com/BjoernWitt/JavaTutorial/wiki/99_02_HOW%E2%80%90TO:-Install-Eclipse-IDE)
 
