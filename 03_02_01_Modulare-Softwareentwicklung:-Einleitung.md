@@ -20,3 +20,27 @@ Nachfolgende Zielsetzungen fördern die Modularisierung und beschreiben die Bene
 * **Reduzierung** auf das Notwendige
 * **Wiederverwertung** von getesteten Programmcode (Modul/Bundle)
 * **Vereinfachte Testbarkeit** durch Kapselung und Abstraktion
+
+## Prinzip: Reifegrad einer Modularisierung
+
+OSGi-Community bietet eine Klassifizierung nach Reifegrad einer Modularisierung an:
+* Level 1: **AD hoc** Monolithisches System aus Klassen und externen Bibliotheken
+* Level 2: **Module** Versionisierte und eindeutige Module, Abhängigkeiten nur unter Modulen
+* Level 3: **Modularität** Entkopplung, Änderungen haben keinen Impact auf andere Module
+* Level 4: **Lose Kopplung** Abstraktion, Servicekonzept und die Implementierung ist streng von Interface getrennt
+* Level 5: **Devolution** Repositorien verwalten die Module und bieten Sichtbarkeit und Verfügbarkeit
+* Level 6: **Dynamik** Module können zur Laufzeit hinzugefügt, entfernt oder ersetzt werden.
+
+## Prinzip: Selbstähnlichkeit einer Architektur
+
+Wie die Wiederholungen der Details bei einem Mandelbrot, lässt sich dieses Vorkommen analog in der Softwareentwicklung als Selbstähnlich beschreiben. 
+Ausgehend von einer Abstrakten Sicht auf das System, wiederholen sich Strukturen, Konzepte und Prinzipien.
+
+<img width="450" height="330" alt="Selbstähnlichkeit einer Architektur" src="https://github.com/user-attachments/assets/3a2e53f8-65fa-4089-9e26-a905a6003d34" />
+
+Konzepte und Prinzipen wiederholen sich in den Schichten:
+* Entkopplung
+* Einfachheit
+* Erweiterbarkeit
+
+Quelle: Seite 14, Software Modular bauen, Ulf Fildebrand ISBN: 978-3-86490-019-8
