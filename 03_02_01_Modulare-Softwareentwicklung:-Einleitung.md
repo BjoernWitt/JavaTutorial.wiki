@@ -4,7 +4,7 @@ Modulare Softwareentwicklung besitzt Relevanz, da durch die gute Strukturierung 
 
 ## Prinzip: Modularisierung
 
-„Modularität (auch Baustein- oder Baukastenprinzip) ist die Aufteilung eines Ganzen in Teile, die als Module, Komponenten, Bauelemente, Baugruppen oder Bausteine bezeichnet werden. Bei geeigneter Form und Funktion können sie zusammengefügt werden oder über entsprechende Schnittstellen interagieren.“
+„Modularität (auch Baustein- oder Baukastenprinzip) ist die Aufteilung eines Ganzen in Teile. Diese Teile werden häufig als Module, Komponenten, Bauelemente, Baugruppen oder Bausteine bezeichnet. Bei geeigneter Form und Funktion können diese zusammengefügt werden oder über entsprechende Schnittstellen miteinander interagieren.“
 
 Der Einsatz von Modulen entspricht dem Prinzip der Kapselung; denn:
 * Die Schnittstelle eines Moduls enthält/benennt nur die Daten(-bereiche), die das Modul als Eingabe und Ergebnis der Verarbeitung braucht/liefert.
@@ -19,4 +19,4 @@ Nachfolgende Zielsetzungen fördern die Modularisierung und beschreiben die Bene
 * **Abstraktion** Trennung von Interface und Implementierung
 * **Reduzierung** auf das Notwendige
 * **Wiederverwertung** von getesteten Programmcode (Modul/Bundle)
-* ** Vereinfachte Testbarkeit** durch Kapselung und Abstraktion
+* **Vereinfachte Testbarkeit** durch Kapselung und Abstraktion
