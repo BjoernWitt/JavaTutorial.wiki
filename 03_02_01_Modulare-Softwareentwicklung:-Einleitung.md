@@ -38,9 +38,23 @@ Ausgehend von einer abstrakten Sicht auf das System, wiederholen sich Strukturen
 
 <img width="450" height="330" alt="Selbstähnlichkeit einer Architektur" src="https://github.com/user-attachments/assets/3a2e53f8-65fa-4089-9e26-a905a6003d34" />
 
+(Quelle: Seite 14, Software Modular bauen, Ulf Fildebrand ISBN: 978-3-86490-019-8)
+
 Häufige sich wiederholende Konzepte und Prinzipen sind:
 * Entkopplung
 * Einfachheit
 * Erweiterbarkeit
 
-Quelle: Seite 14, Software Modular bauen, Ulf Fildebrand ISBN: 978-3-86490-019-8
+Jedes Konzept oder Prinzip fordert in der Modularisierung unterschiedliche technische Design Muster in den verschiedenen Architektur Schichten:
+
+<img width="732" height="719" alt="image" src="https://github.com/user-attachments/assets/1ca96d25-c9f3-44d3-9146-372373c77a4e" />
+
+(Quelle: Seite 293, Software Modular bauen, Ulf Fildebrand ISBN: 978-3-86490-019-8)
+
+Beispiel Entkopplung:
+* Das Design-Pattern **Dependency Injection** zieht sich  komplett durch alle Architekturschichten. 
+* Das Design-Pattern **Services** findet sich nur in dem Schichten Systemarchitektur und Komponentenarchitektur wieder.
+
+
+
+
