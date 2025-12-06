@@ -1,6 +1,6 @@
 # Einleitung modulare Softwareentwicklung
 
-Modulare Softwareentwicklung besitzt Relevanz, da durch die gute Strukturierung eines Softwaresystems, im wesentlichen die Übersicht, Zuverlässigkeit und die Wartbarkeit des Systems erhöht wird. Dies gilt insbesondere für Anwendungen, die sehr langzeitlich betrieben oder für Systeme ab einer bestimmten Größe oder Systeme die durch mehrere Softwareentwickler, zeitgleich oder nachgelagert, weiterentwickelt werden. Im Prinzip bedeutet Modularisierung die Umsetzung bestimmter Designpattern, die auch ohne den Ansatz der Modularisierung bereits die Softwarequalität erhöhen. 
+Modulare Softwareentwicklung besitzt Relevanz, da durch die gute Strukturierung eines Softwaresystems, im wesentlichen die Übersicht, Zuverlässigkeit und die Wartbarkeit des Systems erhöht wird. Dies gilt insbesondere für Anwendungen, die sehr langzeitlich betrieben oder für Systeme ab einer bestimmten Größe oder Systeme, die durch mehrere Softwareentwickler, zeitgleich oder nachgelagert, weiterentwickelt werden. Im Prinzip bedeutet Modularisierung die Umsetzung bestimmter Designpattern, die auch ohne den Ansatz der Modularisierung bereits die Softwarequalität erhöhen. 
 
 ## Prinzip: Modularisierung
 
@@ -33,12 +33,12 @@ OSGi-Community bietet eine Klassifizierung nach Reifegrad einer Modularisierung 
 
 ## Prinzip: Selbstähnlichkeit einer Architektur
 
-Wie die Wiederholungen der Details bei einem Mandelbrot, lässt sich dieses Vorkommen analog in der Softwareentwicklung als Selbstähnlich beschreiben. 
-Ausgehend von einer Abstrakten Sicht auf das System, wiederholen sich Strukturen, Konzepte und Prinzipien.
+Wie die Wiederholungen der Details bei einem Mandelbrot, lässt sich dieses Vorkommen analog in der Softwareentwicklung als selbstähnlich beschreiben. 
+Ausgehend von einer abstrakten Sicht auf das System, wiederholen sich Strukturen, Konzepte und Prinzipien weiterführend, je konkreter die Sicht wird.
 
 <img width="450" height="330" alt="Selbstähnlichkeit einer Architektur" src="https://github.com/user-attachments/assets/3a2e53f8-65fa-4089-9e26-a905a6003d34" />
 
-Konzepte und Prinzipen wiederholen sich in den Schichten:
+Häufige sich wiederholende Konzepte und Prinzipen sind:
 * Entkopplung
 * Einfachheit
 * Erweiterbarkeit
