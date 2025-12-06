@@ -1,6 +1,6 @@
 # Einleitung modulare Softwareentwicklung
 
-Modulare Softwareentwicklung besitzt Relevanz, da durch die gute Strukturierung eines Softwaresystems im wesentlichen die Übersicht, Zuverlässigkeit und die Wartbarkeit des Systems erhöht wird. Dies gilt insbesondere für Anwendungen, die sehr langzeitlich betrieben oder Systeme, die durch mehrere Softwareentwickler, zeitgleich oder nachgelagert, weiterentwickelt werden.
+Modulare Softwareentwicklung besitzt Relevanz, da durch die gute Strukturierung eines Softwaresystems, im wesentlichen die Übersicht, Zuverlässigkeit und die Wartbarkeit des Systems erhöht wird. Dies gilt insbesondere für Anwendungen, die sehr langzeitlich betrieben oder für Systeme ab einer bestimmten Größe oder Systeme die durch mehrere Softwareentwickler, zeitgleich oder nachgelagert, weiterentwickelt werden. Im Prinzip bedeutet Modularisierung die Umsetzung bestimmter Designpattern, die auch ohne den Ansatz der Modularisierung bereits die Softwarequalität erhöhen. 
 
 ## Prinzip: Modularisierung
 
@@ -13,7 +13,7 @@ Der Einsatz von Modulen entspricht dem Prinzip der Kapselung; denn:
 ## Prinzip: Ziele der Modularisierung
 
 Nachfolgende Zielsetzungen fördern die Modularisierung und beschreiben die Benefits, die dadurch entstehen:
-* **Strukturübersicht** viele kleine Programme statt einem monolithischen Sytem
+* **Strukturübersicht** viele kleine Programme anstatt einem monolithischen System
 * **Abhängigkeiten** sind eindeutig und verlässlich definiert
 * **Objektorientierung** durch Kapselung und Geheimnisprinzip
 * **Abstraktion** Trennung von Interface und Implementierung
