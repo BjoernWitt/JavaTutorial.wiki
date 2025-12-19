@@ -48,6 +48,7 @@ Einen Grundstein für die frühe Idee von Java Security legte die Programmiersch
 ![JAAS1](https://github.com/user-attachments/assets/69f5a945-3481-4ec1-a024-2e1721671ce9)
 
 _Authentication_ bedeutet, dass der Benutzer zweifelsfrei erkannt wird. Heutige bezugnehmende Konzepte und Implementierungen hierfür sind _JMAC_ (Java Message Authentication SPI for Containers(s)) oder JASPIC (Java Authentication SPI for Containers).
+
 _Authorization_ bedeutet, dass für den Benutzer Berechtigungen verwaltet und umgesetzt werden. Heutig bezugnehmendes Konzept hierfür ist _JACC_ (Jakarta Authorization Contract for Containers).
 
 Die JAAS API umfasst, wie es der Name schon sagt, die Aufgaben für Authentication und Authorization. Die JAAS API wurde mit Blick auf den Funktionsumfang vom damaligen einfachem PAM, durch nachfolgende zusätzliche Features erweitert:
