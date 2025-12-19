@@ -41,6 +41,9 @@ Um die Assets einer Anwendung in den Containern technisch zu schützen, lassen s
 
 Deklarative Lösungen sind zunächst empfohlen, da sie technisch ausgereift sind und schnellen Entwicklungsfortschritt ermöglichen. Da deklarative Lösungen allerdings gegenüber individuellen Anforderungen funktional eingeschränkt sein können, ist es zuweilen erforderlich programmatische Lösungsansätze zu verfolgen. 
 
+Jakarta EE enthält eine Security API Spezifikation, die portable, plug-in Schnittstellen für Authenication und Identity Stores und einem neuen injectable Security Context bereit hält. Diese Spezifikation bietet Zugriffspunkte für eigene programmatische Lösungen an. Diese können entweder als Build-In Implementierungen, wie vorhanden, angewendet werden, oder je nach individueller Anforderung programmatisch angepasst/erweitert werden (Customization).
+
+
 ## Java Authentication and Authorization Service (JAAS)
 
 Einen Grundstein für die frühe Idee von Java Security legte die Programmierschnittstelle [PAM](https://de.wikipedia.org/wiki/Pluggable_Authentication_Modules) (Pluggable Authentication Modules). In PAM werden Authentisierungsmodule konfiguriert, ohne dass Softwareteile neu kompiliert werden müssen. Nachdem es in dem ersten Release der Servlet API in 1998 weder wesentliche Security (außer: `HttpServletRequest.getRemoteUser()`) gab, wurde [JAAS](https://de.wikipedia.org/wiki/Java_Authentication_and_Authorization_Service) mit der Java SE (Standard Edition) 1.3.1 als Erweiterung und in Java 1.4 (Feb. 2002) als integrierter Teil der Java Platform veröffentlicht. Prinzipiell ist JAAS von der Idee her eine Java Implementierung von PAM. 
