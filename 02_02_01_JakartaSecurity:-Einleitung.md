@@ -56,9 +56,9 @@ _Authorization_ bedeutet, dass für den Benutzer Berechtigungen verwaltet und um
 
 Die JAAS API umfasst, wie es der Name schon sagt, die Aufgaben für Authentication und Authorization. Die JAAS API wurde mit Blick auf den Funktionsumfang vom damaligen einfachem PAM, durch nachfolgende zusätzliche Features erweitert:
 * Konzept von User
-* Definition von Permissions in Policy-Dateien
-  * code location (Wo kommt der Code her - Download)
-  * code signers (Wer stellt Code bereit)
+* Definition von Permissions in Policy-Dateien (running as)
+* code location (Wo kommt der Code her - Download)
+* code signers (Wer stellt Code bereit)
 * Einführung des Typs `Subject` auf Basis des X.509 Public Keys
 * Principal Matching für frühes Rollenkonzept
 
