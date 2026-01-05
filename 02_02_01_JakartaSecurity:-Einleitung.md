@@ -67,3 +67,7 @@ Dies bedeutet, dass JAAS, obwohl es auch programmatische Lösungen ermöglichte,
 ## Quellen
 
  * [Introduction to Security in the Jakarta EE Platform](https://jakarta.ee/learn/docs/jakartaee-tutorial/9.1/security/security-intro/security-intro.html)
+
+## Nächster Abschnitt
+
+Weiterlesen mit: [Walkthrough EE‐Webanwendung](https://github.com/BjoernWitt/JavaTutorial/wiki/02_02_02_JakartaSecurity:-Walkthrough-EE%E2%80%90Webanwendung)
