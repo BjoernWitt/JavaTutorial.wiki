@@ -1,7 +1,13 @@
 # Konzepter der Authentikation 
 
+
 ## Basic & Digest
 
+
+
+### API Keys
+
+### Session Cookie
 
 ## Session
 
