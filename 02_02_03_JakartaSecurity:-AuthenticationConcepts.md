@@ -24,15 +24,17 @@ Die Digest Auth ist quasi wie die Basic Auth mit dem Unterschied einer anderen V
 
 Die Digest Auth Methode ist eine Verbesserung der Basic Auth Methode, da sie MD5 Hashing verwendet. Dennoch gilt sie als veraltet und wird daher kaum noch produktiv eingesetzt.
 
-### API Keys
-
-### Session Cookie
-
-## Session
-
-
 ## API Key
 
+Beim API Key wird für jeden Client ein eindeutiger und einzigartiger Schlüssel generiert und verteilt. Dieser Schlüssel wird bei jedem Request als Authorization Header mit an den Server mit gesendet. Der Server liest den Schlüssel aus und validiert diesen (häufig über Hashing verschattet) mit dem, der in der Datenbank gespeichert ist. Kann der Schlüssel erfolgreich validiert werden, so liefert die Datenbank die User Information und die Permission an den Server.
+
+<img width="1059" height="733" alt="Auth_API_Key" src="https://github.com/user-attachments/assets/d44d618d-9e60-4d86-b6ac-30cc6ca40abf" />
+
+Fehlt der Schlüssel oder ist er in der Datenbank unbekannt sendet der Server entsprechend die Fehlermeldungen: 400 oder 401.
+
+Der große Nachteil dieses Verfahrens ist, dass die Sicherheit komplett an dem vergebenen Schlüssel hängt. Das Verfahren kennt keinerlei periodischen update des Schlüssels, außer man implementiert diesen proprietär. Typische Anwendungsfälle sind in geschlossenen Netzwerken oder beispielsweise einmalige Lizenz Freigaben für Software (Steam). Einfachste Zusatzmaßnahme zur Sicherheit wäre die Validierung des Schlüssels in Verbindung mit IP-Adresse.
+
+## Session
 
 ## JWT und Bearer
 
