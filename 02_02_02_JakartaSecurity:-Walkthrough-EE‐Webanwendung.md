@@ -11,4 +11,6 @@ Wenn wir über Enterprise sprechen, gehen wir in der Regel von einer Mehrschicht
 
 ## Security Walkthrough einer Webanwendung
 
+## Nächster Abschnitt
 
+Weiterlesen mit: [Konzepte der Authentifizierung](https://github.com/BjoernWitt/JavaTutorial/wiki/02_02_03_JakartaSecurity:-AuthenticationConcepts)
