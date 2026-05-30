@@ -30,14 +30,18 @@ Beim API Key wird für jeden Client ein eindeutiger und einzigartiger Schlüssel
 
 Fehlt der Schlüssel oder ist er in der Datenbank unbekannt sendet der Server entsprechend die Fehlermeldungen: 400 oder 401.
 
-Der große Nachteil dieses Verfahrens ist, dass die Sicherheit komplett an dem vergebenen Schlüssel hängt. Wird dieser öffentlich, so kann jeder beliebige Nutzer sich über diesen Schlüssel anmelden, da das Verfahren kennt keinerlei periodischen update des Schlüssels kennt, außer man implementiert diesen proprietär. Typische Anwendungsfälle sind in geschlossenen Netzwerken oder beispielsweise einmalige Lizenz Freigaben für Softwarenutzung. Einfachste Zusatzmaßnahme zur Sicherheit wäre die Validierung des Schlüssels in Verbindung mit IP-Adresse des Senders.
+Der große Nachteil dieses Verfahrens ist, dass die Sicherheit komplett an dem vergebenen Schlüssel hängt. Wird dieser öffentlich, so kann jeder beliebige Nutzer sich über diesen Schlüssel anmelden. Das Verfahren kennt keinerlei periodischen update des Schlüssels, außer man implementiert diesen proprietär oder erweitert den Schlüssel um individuelle Komponenten. Typische Anwendungsfälle sind in geschlossenen Netzwerken oder beispielsweise einmalige Lizenz Freigaben für Softwarenutzung oder Transaktionen. Einfachste Zusatzmaßnahme zur Sicherheit wäre die Validierung des Schlüssels in Verbindung mit IP-Adresse des Senders.
 
 Das Prinzip der API-Token ist dem JWT-Token sehr ähnlich, jedoch nutzt der JWT-Token Serverspezifische Information, die den Schlüssel periodisch veränderbar machen, um so mehr Sicherheit zu schaffen, dazu aber später mehr.
 
 ## Session
 
+Die Session Authentication ist die traditionelle Vorgehensweise für zustandsabhängige Web-Anwendungen. Nachdem die Credentials des Benutzers erfolgreich  ausgewertet wurden, erstellt der Web-Server eine SessionId (Session-Token), die als Cookie im Client gespeichert wird. Bei jedem Request wird der Cookie mit gesendet und vom Server ausgewertet, um die Web-Anwendung kontinuierlich in den Kontext (Zustand) des Benutzers zu bringen. Es können dann Sitzungsdaten oder auch Sitzungsübergreifende Information in Abhängigkeit zur Session gespeichert werden. Dies ist der Fall, wenn zusätzlich ein zentraler Session-Store eingesetzt wird, der auch für die Skalierbarkeit relevant ist, wenn bei zu hoher Last auf verschiedene Server ausgewichen wird. 
+
+<img width="1012" height="742" alt="Auth_Session" src="https://github.com/user-attachments/assets/d79e33aa-39e8-4f97-bc72-bdab23f00994" />
 
 
+Um die Sicherheit des Session-Tokens (SessionId) zu steigern, kann man kryptografisch sichere und unvorhersehbare Zufallsgeneratoren nutzen. Die Übertragung muss ausschließlich über HTTPS erfolgen. Setzen Sie für das Session-Cookie die Attribute HttpOnly (verhindert den Zugriff durch JavaScript) und Secure (wird nur bei HTTPS gesendet). Als Token-Bindung kann die SessionId zusätzlichen mit Merkmalen des Nutzers (z. B. der IP-Adresse oder dem User-Agent) generiert werden. Außerdem ist eine regelmäßige Rotation hilfreich (Login-Wechsel, Timeout, fixe Zeitperiode).
 
 ## JWT und Bearer
 
