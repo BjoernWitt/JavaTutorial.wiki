@@ -1,8 +1,6 @@
 # Konzepte der Authentifizierung
 
-Um die Verbindung zwischen Client und Server abzusichern, können nachfolgende Konzepte zur Authentifizierung umgesetzt werden.
-Unter der Authentifizierung verseht man hier die technische Absicherung zur Sicherstellung, dass der User während der Nutzungsdauer auch 
-tatsächlich der User ist, den man erwartet.
+Um die Verbindung zwischen Client und Server in Bezug auf Sicherstellung des zu erwarteten Nutzers abzusichern, können nachfolgende Konzepte zur Authentifizierung umgesetzt werden. Diese Sicherstellung erfolgt durch technische Vorgänge, die während der gesamten Nutzungsdauer zumeist die Nutzung von HTTP-Header-Information verwendet.
 
 ## Basic & Digest
 
@@ -10,19 +8,19 @@ tatsächlich der User ist, den man erwartet.
 
 Die Basic Auth ist die einfachste Form der Authentifizierung. Der User sendet eine Anfrage an der Server. Dieser erkennt, dass keinerlei
 Information zur Authentifizierung in dem Request existieren und Antwortet mit 401. Gleichzeitig wird in dem Client der Prozess zur Identifikation
-über die Eingabe von User Name und Passwort angefordert. Die nachfolgenden Requests beinhalten den Http-Header: Authorization, der aus einer base64 encodeten Information aus dem User und Passwort besteht. Kann der Server den Http-Header erfolgreich auswerten, so bietet er seinen Service an, andernfalls sendet er erneut 401.
+über die Eingabe von User Name und Passwort angefordert. Die nachfolgenden Requests beinhalten die Http-Header-Information: Authorization, der aus einer base64 encodeten Information aus dem User und Passwort besteht. Kann der Server den Http-Header erfolgreich auswerten, so bietet er seinen Service an, andernfalls sendet er erneut 401.
 
 <img width="805" height="723" alt="Auth_Basic" src="https://github.com/user-attachments/assets/940fbed6-d7b9-432c-bdeb-588d8ea56267" />
 
-Die Basic Auth hat den Nachteil, dass base64 einfach zu "knacken" ist und es daher durch HTTPS gesichert werden muss. Die Basic Auth ist so gut wie nie in Produktiven Umgebungen zu finden, da eine Reihe stärkere Methoden existieren.
+Die Basic Auth hat den Nachteil, dass base64 einfach zu "knacken" ist und es daher mindestens durch HTTPS gesichert werden muss. Die Basic Auth ist so gut wie nie in Produktiven Umgebungen zu finden, da eine Reihe von wesentlich stärkere Methoden existieren. Basic Auth gilt als technisch veraltet.
 
 ### Digest
 
-Die Digest Auth ist quasi wie die Basic Auth mit dem Unterschied einer anderen Verschlüsselung. Wie zuvor sendet der User eine Anfrage an der Server. Dieser erkennt, dass keinerlei Information zur Authentifizierung in dem Request existieren und Antwortet mit 401. Gleichzeitig wird in dem Client der Prozess zur Identifikation über die Eingabe von User Name und Passwort angefordert, wobei der Server zusätzliche Information, wie realm, nounce und response mit sendet. Die nachfolgenden Requests beinhalten den Http-Header: Authorization, der aus einer MD5 encodeten Information aus dem User realm, nounce und Response code, ohne dass ein passwort über den MD5 zurück verfolgbar ist. Kann der Server den Http-Header erfolgreich auswerten, so bietet er seinen Service an, andernfalls sendet er erneut 401.
+Die Digest Auth ist quasi wie die Basic Auth mit dem Unterschied einer anderen Verschlüsselung und basiert auf anderen Quellerten. Wie zuvor sendet der User eine Anfrage an der Server. Dieser erkennt, dass keinerlei Information zur Authentifizierung in dem Request existieren und Antwortet mit 401. Gleichzeitig wird in dem Client der Prozess zur Identifikation über die Eingabe von User Name und Passwort angefordert, wobei der Server zusätzliche Information, wie _realm_, _nounce_ und _response_ mit an den Client sendet. Die nachfolgenden Requests beinhalten den Http-Header: Authorization, der aus einer MD5 encodierten Information aus dem User _realm_, _nounce_ und _response_ code, ohne dass ein passwort über den MD5 zurück verfolgbar ist. Kann der Server den Http-Header erfolgreich auswerten, so bietet er seinen Service an, andernfalls sendet er erneut 401.
 
 <img width="805" height="797" alt="Auth_Basic_Digest" src="https://github.com/user-attachments/assets/e3004dd5-54c3-4495-958e-485c21b8a5b4" />
 
-Die Digest Auth Methode ist eine Verbesserung der Basic Auth Methode, da sie MD5 Hashing verwendet. Dennoch gilt sie als veraltet und wird daher kaum noch produktiv eingesetzt.
+Die Digest Auth Methode ist eine Verbesserung der Basic Auth Methode, da sie MD5 Hashing verwendet. Dennoch gilt sie ebenfalls als veraltet und wird daher kaum noch produktiv eingesetzt.
 
 ## API Key
 
@@ -32,9 +30,14 @@ Beim API Key wird für jeden Client ein eindeutiger und einzigartiger Schlüssel
 
 Fehlt der Schlüssel oder ist er in der Datenbank unbekannt sendet der Server entsprechend die Fehlermeldungen: 400 oder 401.
 
-Der große Nachteil dieses Verfahrens ist, dass die Sicherheit komplett an dem vergebenen Schlüssel hängt. Das Verfahren kennt keinerlei periodischen update des Schlüssels, außer man implementiert diesen proprietär. Typische Anwendungsfälle sind in geschlossenen Netzwerken oder beispielsweise einmalige Lizenz Freigaben für Software (Steam). Einfachste Zusatzmaßnahme zur Sicherheit wäre die Validierung des Schlüssels in Verbindung mit IP-Adresse.
+Der große Nachteil dieses Verfahrens ist, dass die Sicherheit komplett an dem vergebenen Schlüssel hängt. Wird dieser öffentlich, so kann jeder beliebige Nutzer sich über diesen Schlüssel anmelden, da das Verfahren kennt keinerlei periodischen update des Schlüssels kennt, außer man implementiert diesen proprietär. Typische Anwendungsfälle sind in geschlossenen Netzwerken oder beispielsweise einmalige Lizenz Freigaben für Softwarenutzung. Einfachste Zusatzmaßnahme zur Sicherheit wäre die Validierung des Schlüssels in Verbindung mit IP-Adresse des Senders.
+
+Das Prinzip der API-Token ist dem JWT-Token sehr ähnlich, jedoch nutzt der JWT-Token Serverspezifische Information, die den Schlüssel periodisch veränderbar machen, um so mehr Sicherheit zu schaffen, dazu aber später mehr.
 
 ## Session
+
+
+
 
 ## JWT und Bearer
 
