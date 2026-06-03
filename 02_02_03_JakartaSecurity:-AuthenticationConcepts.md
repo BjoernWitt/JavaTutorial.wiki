@@ -43,10 +43,12 @@ Die Session Authentication ist die traditionelle Vorgehensweise für zustandsabh
 
 Um die Sicherheit des Session-Tokens (SessionId) zu steigern, kann man kryptografisch sichere und unvorhersehbare Zufallsgeneratoren nutzen. Die Übertragung muss ausschließlich über HTTPS erfolgen. Setzen Sie für das Session-Cookie die Attribute HttpOnly (verhindert den Zugriff durch JavaScript) und Secure (wird nur bei HTTPS gesendet). Als Token-Bindung kann die SessionId zusätzlichen mit Merkmalen des Nutzers (z. B. der IP-Adresse oder dem User-Agent) generiert werden. Außerdem ist eine regelmäßige Rotation hilfreich (Login-Wechsel, Timeout, fixe Zeitperiode).
 
-## JWT und Bearer
+## JWT und Bearer Token
 
-
-## Single Sign On (SSO)
+JSON-Web-Token und Bearer Token (Überbringer Token) sind der heutige Standardansatz zur Authentifizierung in modernem API Design, da dieser schnell und zustandslos ist. 
 
 
 ## OAuth2 && ODIC
+
+
+## Single Sign On (SSO)
