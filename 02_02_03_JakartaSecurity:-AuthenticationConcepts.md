@@ -1,6 +1,6 @@
 # Konzepte der Authentifizierung
 
-Um die Verbindung zwischen Client und Server in Bezug auf Sicherstellung des zu erwarteten Nutzers abzusichern, können nachfolgende Konzepte zur Authentifizierung umgesetzt werden. Diese Sicherstellung erfolgt durch technische Vorgänge, die während der gesamten Nutzungsdauer zumeist die Nutzung von HTTP-Header-Information verwendet.
+Um die Verbindung zwischen Client und Server in Bezug auf Sicherstellung des zu erwarteten Nutzers abzusichern, können nachfolgende Konzepte zur Authentifizierung umgesetzt werden. Die Sicherstellung erfolgt hierbei durch technische Vorgänge, die während der gesamten Nutzungsdauer zumeist die Nutzung von HTTP-Header-Information verwendet.
 
 ## Basic & Digest
 
@@ -43,10 +43,11 @@ Die Session Authentication ist die traditionelle Vorgehensweise für zustandsabh
 
 Um die Sicherheit des Session-Tokens (SessionId) zu steigern, kann man kryptografisch sichere und unvorhersehbare Zufallsgeneratoren nutzen. Die Übertragung muss ausschließlich über HTTPS erfolgen. Setzen Sie für das Session-Cookie die Attribute HttpOnly (verhindert den Zugriff durch JavaScript) und Secure (wird nur bei HTTPS gesendet). Als Token-Bindung kann die SessionId zusätzlichen mit Merkmalen des Nutzers (z. B. der IP-Adresse oder dem User-Agent) generiert werden. Außerdem ist eine regelmäßige Rotation hilfreich (Login-Wechsel, Timeout, fixe Zeitperiode).
 
-## JWT und Bearer Token
+## JSON-Web-Token und Bearer Token
 
-JSON-Web-Token und Bearer Token (Überbringer Token) sind der heutige Standardansatz zur Authentifizierung in modernem API Design, da dieser schnell und zustandslos ist. 
+JSON-Web-Token (JWT) und Bearer Token (Überbringer Token) sind der heutige Standardansatz (RFC 7519) zur Authentifizierung in modernem API Design. Sie arbeiten schnell, kompakt und sind zustandslos. Durch die digitale Signierung eignet sich das JWT auch zur Authentifizierung, wenn durch dritte Parteien (Identity Provider - IdP) die Integrität des Token sicher gestellt wird. JWT basieren auf clientseitigen Session Information, durch die auf der Serverseite keine zwingende Speicherung der User-Daten mehr erforderlich ist. 
 
+JWT ist inzwischen weit verbreitet, um Single-Sign-On zu realisieren, insbesondere in öffentlichen APIs. Ein weiterer häufiger Anwendungsfall ist der sichere Informationsaustausch zwischen zwei verteilten Teilnehmern. Durch die digitale Signierung (sowohl HEADER, wie auch PAYLOAD) kann auch geprüft werden, ob der Inhalt manipuliert wurde.
 
 ## OAuth2 && ODIC
 
