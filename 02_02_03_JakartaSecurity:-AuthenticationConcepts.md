@@ -30,7 +30,9 @@ Beim API Key wird für jeden Client ein eindeutiger und einzigartiger Schlüssel
 
 Fehlt der Schlüssel oder ist er in der Datenbank unbekannt sendet der Server entsprechend die Fehlermeldungen: 400 oder 401.
 
-Der große Nachteil dieses Verfahrens ist, dass die Sicherheit komplett an dem vergebenen Schlüssel hängt. Wird dieser öffentlich, so kann jeder beliebige Nutzer sich über diesen Schlüssel anmelden. Das Verfahren kennt keinerlei periodischen update des Schlüssels, außer man implementiert diesen proprietär oder erweitert den Schlüssel um individuelle Komponenten. Typische Anwendungsfälle sind in geschlossenen Netzwerken oder beispielsweise einmalige Lizenz Freigaben für Softwarenutzung oder Transaktionen. Einfachste Zusatzmaßnahme zur Sicherheit wäre die Validierung des Schlüssels in Verbindung mit IP-Adresse des Senders.
+Der große Nachteil dieses Verfahrens ist, dass die Sicherheit komplett an dem vergebenen Schlüssel hängt. Wird dieser öffentlich, so kann jeder beliebige Nutzer sich über diesen Schlüssel anmelden. Das Verfahren kennt keinerlei periodischen update des Schlüssels, außer man implementiert diesen proprietär oder erweitert den Schlüssel um individuelle Komponenten. Einfachste Zusatzmaßnahme zur Sicherheit wäre hier die Validierung des Schlüssels in Verbindung mit der IP-Adresse des Senders.
+
+Typische Anwendungsfälle sind öffentliche Dienste (Wetter, Maps, etc.), ein Einsatz in geschlossenen Netzwerken (internal Microservices) ohne Sicherheitsüberprüfung, einmalige Lizenzfreigaben für Softwarenutzung (Steam) oder einfach generell öffentliche Transaktionen. 
 
 Das Prinzip der API-Token ist dem JWT-Token sehr ähnlich, jedoch nutzt der JWT-Token Serverspezifische Information, die den Schlüssel periodisch veränderbar machen, um so mehr Sicherheit zu schaffen, dazu aber später mehr.
 
